@@ -9,7 +9,7 @@
 
 ### Featured Work
 
-- **[Stratum](https://github.com/BlueOceanVale/Stratum)** — Business collabration platform built with Rust, Svelte and Axum.
+- **[Stratum](https://github.com/BlueOceanVale/Stratum)** — Business collaboration platform built with Rust, Svelte and Axum.
 
 
 <p align="center">
